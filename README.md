@@ -32,4 +32,6 @@ wallhue set [PATH_TO_WALLPAPER] && wallhue speed [SPEED]
 ```bash
 wallhue set ~/Pictures/wallpapers/wallpaper.png && wallhue speed 5
 ```
+## Video Example
 
+[Video Example](./wallhue_example.mp4)
