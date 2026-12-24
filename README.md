@@ -34,4 +34,4 @@ wallhue set ~/Pictures/wallpapers/wallpaper.png && wallhue speed 5
 ```
 ## Video Example
 
-[Video Example](./wallhue_example.mp4)
+[demo](./demo.gif)
